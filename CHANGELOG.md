@@ -18,3 +18,10 @@ Documented Valeros damage conversion
 Documented Goblin Warrior damage conversion
 Documented Giant Centipede damage conversion
 Documented Kobold Scout damage conversion
+
+docs: add function interface analysis
+Documented Combatant member functions
+Documented Hero member functions
+Documented Monster member functions
+Documented required free functions
+Identified virtual and pure virtual functions
