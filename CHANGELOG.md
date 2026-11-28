@@ -25,3 +25,9 @@ Documented Hero member functions
 Documented Monster member functions
 Documented required free functions
 Identified virtual and pure virtual functions
+
+docs: add sort and search analysis
+Selected insertion sort for initiative ordering
+Selected linear search for combatant lookup
+Documented algorithm justification
+Documented worst-case comparison counts

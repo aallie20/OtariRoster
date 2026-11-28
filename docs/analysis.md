@@ -145,3 +145,43 @@ find_by_name	Combatant *roster[], int count, const std::string &name	int	Perform
 run_round	Combatant *roster[], int count	void	Executes one combat round in initiative order.
 combat_over	Combatant *roster[], int count	bool	Returns true if one side has no living combatants remaining.
 print_roster	Combatant *roster[], int count	void	Displays every combatant using describe().
+
+Sort and Search Selection
+
+Sorting Algorithm
+
+The program uses insertion sort for the sort_by_initiative() function.
+
+Insertion sort was selected because the roster contains at most 10 combatants. With such a small roster, insertion sort is simple to implement and performs efficiently. The project also requires a stable sort so that combatants with the same initiative remain in their original roster order. Insertion sort is naturally stable when implemented correctly.
+
+Worst-case comparisons:
+
+n(n - 1) / 2
+
+For n combatants, insertion sort may require up to n(n - 1) / 2 comparisons.
+
+Example:
+
+For n = 10,
+
+10(10 - 1) / 2
+
+= 45 comparisons
+
+Search Algorithm
+
+The program uses linear search for the find_by_name() function.
+
+Linear search was selected because the roster is ordered by initiative rather than by combatant name. Binary search requires the data to be sorted by the value being searched for. Since the roster must remain in initiative order for combat, sorting by name would violate the project requirements. Therefore, linear search is the appropriate choice.
+
+Worst-case comparisons:
+
+n
+
+For n combatants, linear search may require checking every combatant before determining that a match exists or does not exist.
+
+Example:
+
+For n = 10,
+
+10 comparisons
