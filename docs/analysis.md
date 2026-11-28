@@ -111,3 +111,37 @@ Calculation:
 (1 × (6 + 1)) / 2 + 0 = 7 / 2 = 3
 
 Average Damage: 3
+
+
+Combatant Member Functions
+
+Function	Parameters	Return Type	Virtual?	Purpose
+take_turn	Combatant *roster[], int count	void	Pure Virtual	Performs a combatant's turn.
+describe	none	void	Pure Virtual	Displays combatant information.
+ombatant	none	destructor	Virtual	Ensures proper cleanup through base-class pointers.
+is_alive	none	bool	No	Returns true if current_hp is greater than 0.
+take_damage	int amount	void	No	Reduces current HP without allowing it to fall below 0.
+roll_initiative	none	void	No	Rolls initiative using d20 + initiative_modifier.
+attack	Combatant *target	void	No	Attempts an attack against the target and applies damage on a hit.
+get_name	none	string	No	Returns the combatant's name.
+get_side	none	string	No	Returns the combatant's side (Hero or Monster).
+get_initiative	none	int	No	Returns the combatant's initiative value.
+get_current_hp	none	int	No	Returns the combatant's current HP.
+
+Hero Member Functions
+Function	Parameters	Return Type	Virtual?	Purpose
+take_turn	Combatant *roster[], int count	void	Override	Finds the living monster with the lowest current HP and attacks it.
+describe	none	void	Override	Displays hero information.
+
+Monster Member Functions
+Function	Parameters	Return Type	Virtual?	Purpose
+take_turn	Combatant *roster[], int count	void	Override	Finds the first living hero in roster order and attacks it.
+describe	none	void	Override	Displays monster information.
+
+Free Functions
+Function	Parameters	Return Type	Purpose
+sort_by_initiative	Combatant *roster[], int count	void	Sorts the roster by descending initiative while preserving ties.
+find_by_name	Combatant *roster[], int count, const std::string &name	int	Performs a linear search and returns the combatant index or -1 if not found.
+run_round	Combatant *roster[], int count	void	Executes one combat round in initiative order.
+combat_over	Combatant *roster[], int count	bool	Returns true if one side has no living combatants remaining.
+print_roster	Combatant *roster[], int count	void	Displays every combatant using describe().
