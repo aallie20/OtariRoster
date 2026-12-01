@@ -31,3 +31,5 @@ Selected insertion sort for initiative ordering
 Selected linear search for combatant lookup
 Documented algorithm justification
 Documented worst-case comparison counts
+
+docs: add design diagrams and flowcharts
