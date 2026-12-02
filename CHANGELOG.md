@@ -139,3 +139,9 @@ Added initiative rolling
 Added initiative sorting
 Added roster display
 Added memory cleanup
+
+feat: add main menu loop
+Added interactive menu
+Added user choice handling
+Added invalid input protection
+Added print roster option

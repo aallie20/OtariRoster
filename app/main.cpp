@@ -69,6 +69,58 @@ int main()
         roster,
         count);
 
+bool combat_finished = false;
+
+int round_number = 1;
+
+int choice = 0;
+
+while (choice != 4)
+{
+    std::cout
+        << "\n1. Print roster\n"
+        << "2. Run one combat round\n"
+        << "3. Find a combatant by name\n"
+        << "4. Quit\n"
+        << "Choice: ";
+
+    if (!(std::cin >> choice))
+    {
+        std::cin.clear();
+
+        std::cin.ignore(
+            1000,
+            '\n');
+
+        std::cout
+            << "Invalid input.\n";
+
+        continue;
+    }
+
+    switch (choice)
+    {
+        case 1:
+            print_roster(
+                roster,
+                count);
+            break;
+
+        case 2:
+            break;
+
+        case 3:
+            break;
+
+        case 4:
+            break;
+
+        default:
+            std::cout
+                << "Invalid choice.\n";
+    }
+}
+
     print_roster(
         roster,
         count);
