@@ -44,7 +44,6 @@ Added attack and initiative interfaces
 Added getter declarations
 
 feat: implement combatant core functionality
-
 Implemented Combatant constructor
 Implemented virtual destructor
 Implemented is_alive
@@ -53,9 +52,21 @@ Implemented roll_initiative
 Implemented getter functions
 
 feat: implement combat attack behavior
-
 Added armor class getter
 Implemented Combatant attack function
 Added hit and miss determination
 Added combat damage application
 Added required attack output format
+
+feat: add Hero class interface
+Added Hero class declaration
+Added Hero inheritance from Combatant
+Declared Hero constructor
+Declared take_turn override
+Declared describe override
+
+feat: implement Hero class
+Implemented Hero constructor
+Added Hero describe function
+Added Hero take_turn stub
+Connected Hero to Combatant base class
