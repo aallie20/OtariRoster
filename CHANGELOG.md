@@ -107,3 +107,9 @@ Added roster_functions header
 Added roster_functions source file
 Implemented print_roster
 Added roster_functions.cpp to CMake build
+
+feat: implement find_by_name function
+
+Implemented hand-written linear search
+Added exact name matching
+Added -1 return value for missing combatants
