@@ -33,3 +33,12 @@ Documented algorithm justification
 Documented worst-case comparison counts
 
 docs: add design diagrams and flowcharts
+
+feat: add Combatant class interface
+Added abstract Combatant base class
+Added protected combat statistics
+Added pure virtual take_turn function
+Added pure virtual describe function
+Added virtual destructor declaration
+Added attack and initiative interfaces
+Added getter declarations
