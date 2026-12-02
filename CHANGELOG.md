@@ -145,3 +145,10 @@ Added interactive menu
 Added user choice handling
 Added invalid input protection
 Added print roster option
+
+feat: implement combat round menu option
+Added round counter
+Added combat completion tracking
+Added run_round menu option
+Added winner announcement
+Prevented rounds after combat ends

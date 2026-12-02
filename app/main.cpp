@@ -107,6 +107,56 @@ while (choice != 4)
             break;
 
         case 2:
+
+            if (combat_finished)
+    {
+        std::cout
+            << "Combat is already over.\n";
+
+        break;
+    }
+
+    std::cout
+        << "\nRound "
+        << round_number
+        << '\n';
+
+    run_round(
+        roster,
+        count);
+
+    ++round_number;
+
+    if (combat_over(
+            roster,
+            count))
+    {
+        combat_finished = true;
+
+        bool hero_alive = false;
+
+        for (int i = 0; i < count; ++i)
+        {
+            if (roster[i]->get_side() == "Hero" &&
+                roster[i]->is_alive())
+            {
+                hero_alive = true;
+            }
+        }
+
+        if (hero_alive)
+        {
+            std::cout
+                << "Heroes win!\n";
+        }
+        else
+        {
+            std::cout
+                << "Monsters win!\n";
+        }
+    }
+
+
             break;
 
         case 3:
