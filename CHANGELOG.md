@@ -101,3 +101,9 @@ feat: implement Monster targeting behavior
 Implemented Monster::take_turn
 Added first living hero selection
 Added attack execution for valid targets
+
+feat: implement print_roster function
+Added roster_functions header
+Added roster_functions source file
+Implemented print_roster
+Added roster_functions.cpp to CMake build
