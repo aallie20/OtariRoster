@@ -118,3 +118,9 @@ Implemented combat_over
 Added hero survival check
 Added monster survival check
 Added combat completion detection
+
+feat: implement run_round function
+Implemented run_round
+Added initiative-order turn processing
+Added alive combatant check
+Added polymorphic take_turn execution
