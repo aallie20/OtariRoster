@@ -109,7 +109,12 @@ Implemented print_roster
 Added roster_functions.cpp to CMake build
 
 feat: implement find_by_name function
-
 Implemented hand-written linear search
 Added exact name matching
 Added -1 return value for missing combatants
+
+feat: implement combat_over function
+Implemented combat_over
+Added hero survival check
+Added monster survival check
+Added combat completion detection
