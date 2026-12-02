@@ -129,3 +129,13 @@ feat: implement sort_by_initiative function
 Implemented stable insertion sort
 Added descending initiative ordering
 Preserved original order for initiative ties
+
+feat: create combat roster initialization
+Added main program entry point
+Added roster creation
+Added hero initialization
+Added monster initialization
+Added initiative rolling
+Added initiative sorting
+Added roster display
+Added memory cleanup

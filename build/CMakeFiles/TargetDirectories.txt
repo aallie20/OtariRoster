@@ -1,0 +1,4 @@
+/home/allison-avila/cosc1437/OtariRoster/build/CMakeFiles/otari_lib.dir
+/home/allison-avila/cosc1437/OtariRoster/build/CMakeFiles/otari_roster.dir
+/home/allison-avila/cosc1437/OtariRoster/build/CMakeFiles/edit_cache.dir
+/home/allison-avila/cosc1437/OtariRoster/build/CMakeFiles/rebuild_cache.dir
