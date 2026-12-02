@@ -74,3 +74,10 @@ Connected Hero to Combatant base class
 chore: add hero source file to cmake build
 Added src/hero.cpp to otari_lib target
 Updated build configuration for Hero class compilation
+
+feat: add Monster class interface
+Added Monster class declaration
+Added Monster inheritance from Combatant
+Declared Monster constructor
+Declared take_turn override
+Declared describe override
