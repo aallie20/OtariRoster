@@ -89,6 +89,10 @@ Added Monster take_turn stub
 Connected Monster to Combatant base class
 
 chore: add monster source file to cmake build
-
 Added src/monster.cpp to otari_lib target
 Updated build configuration for Monster class compilation
+
+feat: implement Hero targeting behavior
+Implemented Hero::take_turn
+Added lowest HP monster selection
+Added attack execution for valid targets
