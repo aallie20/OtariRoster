@@ -70,3 +70,7 @@ Implemented Hero constructor
 Added Hero describe function
 Added Hero take_turn stub
 Connected Hero to Combatant base class
+
+chore: add hero source file to cmake build
+Added src/hero.cpp to otari_lib target
+Updated build configuration for Hero class compilation
