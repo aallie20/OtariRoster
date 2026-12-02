@@ -87,3 +87,8 @@ Implemented Monster constructor
 Added Monster describe function
 Added Monster take_turn stub
 Connected Monster to Combatant base class
+
+chore: add monster source file to cmake build
+
+Added src/monster.cpp to otari_lib target
+Updated build configuration for Monster class compilation
