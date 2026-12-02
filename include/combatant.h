@@ -55,6 +55,9 @@ public:
     int get_initiative() const;
 
     int get_current_hp() const;
+   
+   int get_armor_class() const;
+
 };
 
 #endif

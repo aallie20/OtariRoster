@@ -51,3 +51,11 @@ Implemented is_alive
 Implemented take_damage
 Implemented roll_initiative
 Implemented getter functions
+
+feat: implement combat attack behavior
+
+Added armor class getter
+Implemented Combatant attack function
+Added hit and miss determination
+Added combat damage application
+Added required attack output format

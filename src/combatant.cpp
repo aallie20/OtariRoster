@@ -68,3 +68,63 @@ int Combatant::get_current_hp() const
 {
     return m_current_hp;
 }
+
+int Combatant::get_armor_class() const
+{
+    return m_armor_class;
+}
+
+void Combatant::attack(
+    Combatant *target)
+{
+    int roll = std::rand() % 20 + 1;
+
+    int total =
+        roll +
+        m_attack_bonus;
+
+    if (total >=
+        target->get_armor_class())
+    {
+        target->take_damage(
+            m_damage);
+
+        std::cout
+            << m_name
+            << " attacks "
+            << target->get_name()
+            << ": rolled "
+            << roll
+            << " + "
+            << m_attack_bonus
+            << " = "
+            << total
+            << " vs AC "
+            << target->get_armor_class()
+            << ": HIT for "
+            << m_damage
+            << " damage ("
+            << target->get_name()
+            << " HP: "
+            << target->get_current_hp()
+            << ")"
+            << '\n';
+    }
+    else
+    {
+        std::cout
+            << m_name
+            << " attacks "
+            << target->get_name()
+            << ": rolled "
+            << roll
+            << " + "
+            << m_attack_bonus
+            << " = "
+            << total
+            << " vs AC "
+            << target->get_armor_class()
+            << ": MISS"
+            << '\n';
+    }
+}
