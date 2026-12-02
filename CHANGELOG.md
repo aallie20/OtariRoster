@@ -81,3 +81,9 @@ Added Monster inheritance from Combatant
 Declared Monster constructor
 Declared take_turn override
 Declared describe override
+
+feat: implement Monster class
+Implemented Monster constructor
+Added Monster describe function
+Added Monster take_turn stub
+Connected Monster to Combatant base class
