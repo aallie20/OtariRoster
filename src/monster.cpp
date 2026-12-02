@@ -24,6 +24,22 @@ void Monster::take_turn(
     Combatant *roster[],
     int count)
 {
+    Combatant *target = nullptr;
+
+    for (int i = 0; i < count; ++i)
+    {
+        if (roster[i]->get_side() == "Hero" &&
+            roster[i]->is_alive())
+        {
+            target = roster[i];
+            break;
+        }
+    }
+
+    if (target != nullptr)
+    {
+        attack(target);
+    }
 }
 
 void Monster::describe()

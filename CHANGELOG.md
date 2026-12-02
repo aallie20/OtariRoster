@@ -96,3 +96,8 @@ feat: implement Hero targeting behavior
 Implemented Hero::take_turn
 Added lowest HP monster selection
 Added attack execution for valid targets
+
+feat: implement Monster targeting behavior
+Implemented Monster::take_turn
+Added first living hero selection
+Added attack execution for valid targets
