@@ -67,3 +67,26 @@ void run_round(
         }
     }
 }
+
+void sort_by_initiative(
+    Combatant *roster[],
+    int count)
+{
+    for (int i = 1; i < count; ++i)
+    {
+        Combatant *key = roster[i];
+
+        int j = i - 1;
+
+        while (j >= 0 &&
+               roster[j]->get_initiative() <
+               key->get_initiative())
+        {
+            roster[j + 1] = roster[j];
+
+            --j;
+        }
+
+        roster[j + 1] = key;
+    }
+}

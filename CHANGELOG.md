@@ -124,3 +124,8 @@ Implemented run_round
 Added initiative-order turn processing
 Added alive combatant check
 Added polymorphic take_turn execution
+
+feat: implement sort_by_initiative function
+Implemented stable insertion sort
+Added descending initiative ordering
+Preserved original order for initiative ties
