@@ -152,3 +152,9 @@ Added combat completion tracking
 Added run_round menu option
 Added winner announcement
 Prevented rounds after combat ends
+
+feat: implement combatant name lookup
+Added menu option for combatant search
+Integrated find_by_name function
+Added exact name lookup
+Added not found handling

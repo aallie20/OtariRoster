@@ -160,7 +160,39 @@ while (choice != 4)
             break;
 
         case 3:
-            break;
+
+            {
+    std::string name;
+
+    std::cout
+        << "Enter combatant name: ";
+
+    std::cin.ignore(
+        1000,
+        '\n');
+
+    std::getline(
+        std::cin,
+        name);
+
+    int index =
+        find_by_name(
+            roster,
+            count,
+            name);
+
+    if (index == -1)
+    {
+        std::cout
+            << "Combatant not found.\n";
+    }
+    else
+    {
+        roster[index]->describe();
+    }
+
+    break;
+}
 
         case 4:
             break;
