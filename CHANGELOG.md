@@ -42,3 +42,12 @@ Added pure virtual describe function
 Added virtual destructor declaration
 Added attack and initiative interfaces
 Added getter declarations
+
+feat: implement combatant core functionality
+
+Implemented Combatant constructor
+Implemented virtual destructor
+Implemented is_alive
+Implemented take_damage
+Implemented roll_initiative
+Implemented getter functions
