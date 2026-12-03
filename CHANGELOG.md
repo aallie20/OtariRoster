@@ -158,3 +158,9 @@ Added menu option for combatant search
 Integrated find_by_name function
 Added exact name lookup
 Added not found handling
+
+docs: add gdb maintenance log 
+Documented polymorphism debugging session
+Verified Combatant pointers resolve to derived types
+Documented attack debugging session 
+Verified hit point changes during combat
